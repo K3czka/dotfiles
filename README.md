@@ -1,8 +1,3 @@
-Aaa, rozumiem — chcesz, żeby README było normalnie sformatowane na GitHubie: duże nagłówki, listy, osobne sekcje i bloki kodu, a nie wszystko zlane w jeden tekst.
-
-Wklej poniższą wersję bezpośrednio do `README.md`:
-
-Pisanie
 
 # k3czka's dotfiles
 
