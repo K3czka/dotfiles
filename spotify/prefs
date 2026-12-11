@@ -1,0 +1,14 @@
+core.clock_delta=0
+app.window.position.height=670
+autologin.username="31yhrie6hhxc4oze3iqxnvgubgwa"
+autologin.saved_credentials="{\"31yhrie6hhxc4oze3iqxnvgubgwa\":[\"31yhrie6hhxc4oze3iqxnvgubgwa\",\"2yaAtbJdZrOlloLLlDQhK1VLjaRdcvNeftT6UQUkI4XzNz3B1YFo14g63hZEHCHpSEL6EzwDCQ2ryU/oPKHwxvM9HJ2V61iyypCPSpkWM95lwFQW1VvhpSX0E5WR/GDyuDuh2oSPiNR+JaOsBDapjYldND2uCyqdT8fNDlS44R2PVi8zAh4urjjyPZhrmr346y8EB8r8kVuKh0AwWiMmbpEw8Shd+7+uoBN0wmIc4jQENcXXh/7X0VVF55jqiAT3BWTjmycE+rP6OJK/WSiWHKMihRVqbDMNDGvSm+CPBGql1/fhr/v3FEDTjNWKpM2e\"]}"
+autologin.canonical_username="31yhrie6hhxc4oze3iqxnvgubgwa"
+autologin.blob="2yaAtbJdZrOlloLLlDQhK1VLjaRdcvNeftT6UQUkI4XzNz3B1YFo14g63hZEHCHpSEL6EzwDCQ2ryU/oPKHwxvM9HJ2V61iyypCPSpkWM95lwFQW1VvhpSX0E5WR/GDyuDuh2oSPiNR+JaOsBDapjYldND2uCyqdT8fNDlS44R2PVi8zAh4urjjyPZhrmr346y8EB8r8kVuKh0AwWiMmbpEw8Shd+7+uoBN0wmIc4jQENcXXh/7X0VVF55jqiAT3BWTjmycE+rP6OJK/WSiWHKMihRVqbDMNDGvSm+CPBGql1/fhr/v3FEDTjNWKpM2e"
+app.window.state.saved=true
+app.window.position.width=1280
+es.send-on-startup=true
+storage.last-location="/home/k3czka/.cache/spotify/Storage"
+app.window.position.x=291
+app.window.position.saved=true
+app.window.position.y=206
+app.last-launched-version="1.3.8.620.g39b276d5d7ac"
